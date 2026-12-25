@@ -1,0 +1,18 @@
+Final model (unweighted logistic, n = 2,578; 159 events)
+
+logit(p) = -1.1093
+           + 0.041480 * age (years)
+           - 0.062299 * weight (kg)
+           + 0.887659 * (1 if non-Hispanic White, else 0)
+           + 0.006006 * ALP (U/L)
+           - 0.009789 * eGFR (mL/min/1.73 m2)
+           + 0.069367 * NLR
+
+Predicted risk p = 1 / (1 + exp(-logit(p))).
+
+Note: intercept is conditional on the other variables being zero; for clinical use,
+center continuous variables or use the full predicted probability from the model.
+Intercept update for 2013-2018 validation: add 0.3267 to the linear predictor
+(mean predicted risk 5.4% -> 7.0%; observed 7.3%).
+
+Reference: age 20-29 years men, 2005-2010, femoral neck BMD mean 0.9732, SD 0.1439.

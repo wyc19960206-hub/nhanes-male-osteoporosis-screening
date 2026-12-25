@@ -1,0 +1,15 @@
+﻿Analysis,Value
+"15-variable model, AUC derivation / validation",0.810 / 0.827
+"Survey-weighted model, AUC validation",0.824
+"Single median/mode imputation, AUC validation",0.804
+"Multiple imputation (5 imputations), AUC derivation / validation",0.813 / 0.803
+"WHO/NHANES III female reference (BMD <=0.56 g/cm2), events derivation / validation",56 / 52
+"WHO/NHANES III female reference, AUC derivation / validation",0.848 / 0.803
+"Spline for weight (4 knots), AUC derivation / validation",0.817 / 0.827
+"Four-variable model (age, weight, race/ethnicity, ALP), AUC derivation / validation",0.800 / 0.828
+"Optimism-corrected AUC (bootstrap, B=300)",0.800
+NRI vs OST (95% CI),0.583 (0.417-0.752)
+IDI vs OST (95% CI),0.0202 (0.0097-0.0315)
+10% threshold: sensitivity / specificity,57.9% / 88.6%
+10% threshold: PPV / NPV,28.5% / 96.4%
+10% threshold: proportion flagged,14.8%

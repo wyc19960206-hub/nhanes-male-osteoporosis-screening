@@ -1,0 +1,11 @@
+{
+ "men_ge50_with_bmd": 5608,
+ "derivation_n": 3328,
+ "validation_n": 2280,
+ "derivation_events": 212,
+ "validation_events": 169,
+ "derivation_complete": 2578,
+ "validation_complete": 1731,
+ "derivation_complete_events": 159,
+ "validation_complete_events": 126
+}

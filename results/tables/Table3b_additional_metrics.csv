@@ -1,0 +1,10 @@
+﻿Metric,Value
+"Optimism-corrected AUC (bootstrap, B=300)",0.800
+DeLong test vs OST (validation),"z=3.75, p=0.0002"
+NRI vs OST (validation),0.583 (0.417 to 0.752)
+IDI vs OST (validation),0.0202 (0.0097 to 0.0315)
+Sensitivity at 10% threshold,57.9%
+Specificity at 10% threshold,88.6%
+PPV / NPV at 10% threshold,28.5% / 96.4%
+Proportion flagged at 10% threshold,14.8%
+Full 15-variable model AUC (derivation / validation),0.810 / 0.827

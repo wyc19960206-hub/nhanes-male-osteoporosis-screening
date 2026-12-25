@@ -1,0 +1,6 @@
+﻿Set,n,Events,AUC (95% CI),Calibration slope,Calibration intercept,Brier score,Mean predicted / observed (%)
+Derivation (2005-2010),2578,159,0.805 (0.768-0.841),1.00,0.00,0.0516,6.2 / 6.2
+Temporal validation (2013-2018),1731,126,0.828 (0.789-0.861),1.13 (0.95-1.34),0.37 (0.17-0.54),0.0591,5.4 / 7.3
+"Validation, weighted model",1731,126,0.824,1.17,0.33,0.0591,
+"Validation, after intercept update",1731,126,0.828,1.13,0.00 (by design),0.0579,7.3 / 7.3
+OST (validation),1731,126,0.795,,,,
