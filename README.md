@@ -93,4 +93,7 @@ MIT — see `LICENSE`.
 
 ## Citation
 
-If you use this code, please cite the manuscript above. A Zenodo DOI for the code release v1.0.0 is provided in the repository release notes.
+If you use this code, please cite the manuscript above. The code is archived on Zenodo:
+
+- Concept DOI (all versions): [10.5281/zenodo.25621087](https://doi.org/10.5281/zenodo.25621087)
+- Version DOI (v1.0.1): [10.5281/zenodo.25621088](https://doi.org/10.5281/zenodo.25621088)
