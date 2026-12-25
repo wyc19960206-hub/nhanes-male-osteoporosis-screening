@@ -28,7 +28,7 @@ Public data from the U.S. National Health and Nutrition Examination Survey (NHAN
 - Population: men aged ≥50 years with valid femoral neck bone mineral density (DXA)
 - Outcome: osteoporosis, femoral neck T-score ≤ −2.5 (young-adult male reference, 2005–2010 men aged 20–29: mean 0.973 g/cm², SD 0.144)
 
-Raw XPT files are not redistributed here; `code/01_download.py` retrieves them directly from CDC. Processed cohorts and all result files are included so that analyses can be inspected and re-run offline.
+Raw XPT files are not redistributed here; `code/01_download.py` retrieves them directly from CDC and `code/02_clean_merge.py` rebuilds `data/processed/merged_raw.csv`. The two analysis cohorts (`cohort_completecase.csv`, `cohort_all_with_bmd.csv`) and all result files are included so that analyses can be inspected and re-run offline (scripts 03–07).
 
 ## Model
 
